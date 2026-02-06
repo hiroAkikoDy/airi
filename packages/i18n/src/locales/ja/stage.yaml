@@ -5,7 +5,7 @@ chat:
       core-system: コアシステム
       you: あなた
   reasoning: Reasoning
-message: 何か話しかけてみましょう…
+message: こんにちはなのだ！七花ファームへようこそなのだ！
 operations:
   load-models: モデルの読み込み
   load-models-status:
